@@ -16,3 +16,8 @@ A 5 TL coin (28 mm) lies beside the dish as the size scale.
 | Flash | Off |
 | Image size | 5184 × 3456 px, JPEG |
 | Interval | 60.4 min (median) |
+
+
+<p>
+  <img src="results/comparison_histogram.gif" width="400">
+</p>
