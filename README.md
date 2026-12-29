@@ -19,5 +19,5 @@ A 5 TL coin (28 mm) lies beside the dish as the size scale.
 
 
 <p>
-  <img src="results/comparison_histogram.gif" width="400">
+  <img src="results/comparison_histogram.gif" width="800">
 </p>
