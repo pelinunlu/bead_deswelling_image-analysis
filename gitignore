@@ -1,0 +1,22 @@
+# .gitignore for "image analysis"
+# Lists what Git leaves out. Everything else in the folder (scripts, photos, Excel tables,
+# graphs, drying maps, GIFs, Origin projects) goes to GitHub with its folder structure.
+
+# Remade from the photos by step 1 (Cellpose cache, about 0.9 GB)
+results/*/masks/
+results/*/settings_test/
+
+# Single histogram frames; the GIF made from them is kept
+results/*/origin_hist_frames/frame_*.png
+
+# Old Cellpose trial outputs
+cellpose_test/
+
+# Python's own cache
+__pycache__/
+*.pyc
+
+# Windows and Office temporary files
+Thumbs.db
+desktop.ini
+~$*
