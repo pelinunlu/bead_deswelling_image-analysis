@@ -8,7 +8,7 @@ A 5 TL coin (28.0 mm) lies beside the dish as the size scale.
 <table align="center">
   <tr><th align="center">Step / setting</th><th align="center">Value</th></tr>
   <tr><td align="center">Bead transfer</td><td align="center">Sieved out of the distilled-water bath, drained 1 min, packed in a tight single layer in a Petri dish</td></tr>
-  <tr><td align="center">Drying</td><td align="center">Room temperature, open bench, until all beads dried (35.7–50.2 h)</td></tr>
+  <tr>Drying</td><td align="center">Room temperature, open bench, until all beads dried (35.7–50.2 h)</tr>
   <tr><td align="center">Lighting</td><td align="center">Bench lighting diffused with white paper</td></tr>
   <tr><td align="center">Camera</td><td align="center">Canon EOS Rebel T2i, fixed above the dish</td></tr>
   <tr><td align="center">Focal length</td><td align="center">55 mm (lens model not recorded)</td></tr>
