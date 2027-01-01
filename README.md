@@ -1,14 +1,16 @@
 # bead_deswelling_image-analysis
 
-<p align="center">
-SAMPLE NAMING = <code>&lt;alginate %&gt;_alg+&lt;molarity&gt;M &lt;salt&gt;</code> (Cl = CaCl₂, NO3 = Ca(NO₃)₂).<br>
 Each folder holds the time-lapse of one Petri dish.<br>
-A 5 TL coin (28 mm) lies beside the dish as the size scale.
+A 5 TL coin (28.0 mm) lies beside the dish as the size scale.
 </p>
 
+<h3 align="center">Sample preparation and imaging</h3>
 <table align="center">
-  <tr><th align="center">Setting</th><th align="center">Value</th></tr>
-  <tr><td align="center">Camera</td><td align="center">Canon EOS Rebel T2i</td></tr>
+  <tr><th align="center">Step / setting</th><th align="center">Value</th></tr>
+  <tr><td align="center">Bead transfer</td><td align="center">Sieved out of the distilled-water bath, drained 1 min, packed in a tight single layer in a Petri dish</td></tr>
+  <tr><td align="center">Drying</td><td align="center">Room temperature, open bench, until all beads dried (35.7–50.2 h)</td></tr>
+  <tr><td align="center">Lighting</td><td align="center">Bench lighting diffused with white paper</td></tr>
+  <tr><td align="center">Camera</td><td align="center">Canon EOS Rebel T2i, fixed above the dish</td></tr>
   <tr><td align="center">Focal length</td><td align="center">55 mm (lens model not recorded)</td></tr>
   <tr><td align="center">Mode</td><td align="center">Manual exposure, no exposure compensation</td></tr>
   <tr><td align="center">Aperture</td><td align="center">f/7.1 (3_alg+0.2M Cl: f/8)</td></tr>
@@ -18,6 +20,20 @@ A 5 TL coin (28 mm) lies beside the dish as the size scale.
   <tr><td align="center">Flash</td><td align="center">Off</td></tr>
   <tr><td align="center">Image size</td><td align="center">5184 × 3456 px, JPEG</td></tr>
   <tr><td align="center">Interval</td><td align="center">60.4 min (median)</td></tr>
+</table>
+
+<h3 align="center">Image processing</h3>
+<table align="center">
+  <tr><th align="center">Step / setting</th><th align="center">Value</th></tr>
+  <tr><td align="center">Segmentation model</td><td align="center">Cellpose-SAM (cpsam_v2), pre-trained, no retraining</td></tr>
+  <tr><td align="center">Hardware</td><td align="center">NVIDIA GeForce RTX 3050, PyTorch with CUDA</td></tr>
+  <tr><td align="center">Cellpose input scale</td><td align="center">0.4 of full resolution (beads ≈ 20–60 px)</td></tr>
+  <tr><td align="center">Default thresholds</td><td align="center">flow 0.4, cell probability 0.0</td></tr>
+  <tr><td align="center">2_alg+0.2M NO3</td><td align="center">scale 0.3, flow 0.8, cell probability −2.0</td></tr>
+  <tr><td align="center">2.5_ alg+0.2M NO3</td><td align="center">scale 0.3, flow 1.0, cell probability −3.0</td></tr>
+  <tr><td align="center">Length calibration</td><td align="center">Circular Hough transform on the coin</td></tr>
+  <tr><td align="center">Size and shape measurement</td><td align="center">scikit-image, on the full-resolution images, converted to mm</td></tr>
+  <tr><td align="center">Software</td><td align="center">Python 3.11, scripts in this repository</td></tr>
 </table>
 
 <p align="center">
