@@ -38,7 +38,7 @@ A 5 TL coin (28.0 mm) lies beside the dish as the size scale.
   <tr><td>Interval</td><td>60.4 min (median)</td></tr>
 </table>
 
-<h3 align="center">Image processing</h3>
+<h3 align="center"> 「 ✦ Image processing ✦ 」</h3>
 <table align="center">
   <tr><th>Step / setting</th><th>Value</th></tr>
   <tr><td>Segmentation model</td><td><a href="https://github.com/MouseLand/cellpose">Cellpose-SAM</a> (cpsam_v2), pre-trained, no retraining [1]</td></tr>
