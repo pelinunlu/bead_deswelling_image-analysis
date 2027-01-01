@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <img src="results/3_alg+0.2M Cl_analysis/drying_map.png" width="800">
+  <img src="results/drying_map_animation/3_alg+0.2M Cl_drying_map_animation.gif" width="800">
 </p>
 
 <p align="center">
