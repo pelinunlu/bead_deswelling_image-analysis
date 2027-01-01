@@ -33,7 +33,7 @@ A 5 TL coin (28 mm) lies beside the dish as the size scale.
   <img src="results/3_alg+0.2M Cl_analysis/origin_hist_frames/histogram_timelapse.gif" width="500">
 </p>
 
-<h1 align="center">⠂⠄⠄⠂⠁⠁⠂⠄⠄⠂⠁⠁⠂⠄⠄⠂ ⠂⠄⠄⠂⠄ ‧⠂⠄⠄⠂⠁⠁⠂⠄⠄⠂⠁⠁⠂⠄⠄⠂ ⠂⠄⠄⠂⠄ ‧</h1>
+<h1 align="center">⠂⠄⠄⠂⠁⠁⠂⠄⠄⠂⠁⠁⠂⠄⠄⠂ ⠂⠄⠄⠂☆‧</h1>
 
 <p align="center">
   <img src="results/comparison_timelapse.gif" width="800">
