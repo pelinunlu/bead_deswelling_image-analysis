@@ -46,7 +46,7 @@ A 5 TL coin (28.0 mm) lies beside the dish as the size scale.
   <tr><td>2_alg+0.2M NO3</td><td>scale 0.3, flow 0.8, cell probability −2.0</td></tr>
   <tr><td>2.5_ alg+0.2M NO3</td><td>scale 0.3, flow 1.0, cell probability −3.0</td></tr>
   <tr><td>Length calibration</td><td>Circular Hough transform on the coin</td></tr>
-  <tr><td>Size and shape measurement</td><td>scikit-image, on the full-resolution images, converted to mm</td></tr>
+  <tr><td>Size and shape measurement</td><td><a href="https://scikit-image.org">scikit-image</a>, on the full-resolution images, converted to mm [2]</td></tr>
   <tr><td>Software</td><td>Python 3.11, scripts in this repository</td></tr>
 </table>
 
@@ -63,10 +63,13 @@ A 5 TL coin (28.0 mm) lies beside the dish as the size scale.
 
 <h3 align="center"> ────────「 Software and references 」────────</h3>
 <p>
-Bead segmentation uses Cellpose-SAM by the MouseLand lab (HHMI Janelia), installed with pip.
-None of its code or model weights are included in this repository.
+Bead segmentation uses Cellpose-SAM by the MouseLand lab (HHMI Janelia), and size and shape measurement uses scikit-image. Both are installed with pip; none of their code or model weights are included in this repository.
 </p>
 <p>
 [1] Pachitariu, M., Rariden, M. &amp; Stringer, C. (2025). Cellpose-SAM: superhuman generalization for cellular segmentation. <i>bioRxiv</i>. <a href="https://doi.org/10.1101/2025.04.28.651001">doi:10.1101/2025.04.28.651001</a><br>
 Code: <a href="https://github.com/MouseLand/cellpose">github.com/MouseLand/cellpose</a>
+</p>
+<p>
+[2] van der Walt, S., Schönberger, J. L., Nunez-Iglesias, J., Boulogne, F., Warner, J. D., Yager, N., Gouillart, E. &amp; Yu, T. (2014). scikit-image: image processing in Python. <i>PeerJ</i>, 2, e453. <a href="https://doi.org/10.7717/peerj.453">doi:10.7717/peerj.453</a><br>
+Code: <a href="https://github.com/scikit-image/scikit-image">github.com/scikit-image/scikit-image</a>
 </p>
