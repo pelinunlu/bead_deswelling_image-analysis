@@ -5,6 +5,29 @@ Each folder holds the time-lapse of one Petri dish.<br>
 A 5 TL coin (28.0 mm) lies beside the dish as the size scale.
 </p>
 
+<p align="center">
+  <img src="results/3_alg+0.2M Cl_analysis/timelapse.gif" width="49%">
+  <img src="results/3_alg+0.2M Cl_analysis/origin_graphs/BeadTracks.png" width="49%">
+</p>
+
+<p align="center">
+  <img src="results/3_alg+0.2M Cl_analysis/drying_map.png" width="800">
+</p>
+
+<p align="center">
+  <img src="results/3_alg+0.2M Cl_analysis/origin_hist_frames/histogram_timelapse.gif" width="500">
+</p>
+
+<h1 align="center">⠂⠄⠄⠂⠁⠁⠂⠄⠄⠂⠁⠁⠂⠄⠄⠂ ⠂⠄⠄⠂☆‧</h1>
+
+<p align="center">
+  <img src="results/comparison_timelapse.gif" width="800">
+</p>
+
+<p align="center">
+  <img src="results/comparison_histogram.gif" width="800">
+</p>
+
 <h3 align="center">Sample preparation and imaging</h3>
 <table align="center">
   <tr><th>Step / setting</th><th>Value</th></tr>
@@ -36,29 +59,6 @@ A 5 TL coin (28.0 mm) lies beside the dish as the size scale.
   <tr><td>Size and shape measurement</td><td>scikit-image, on the full-resolution images, converted to mm</td></tr>
   <tr><td>Software</td><td>Python 3.11, scripts in this repository</td></tr>
 </table>
-
-<p align="center">
-  <img src="results/3_alg+0.2M Cl_analysis/timelapse.gif" width="49%">
-  <img src="results/3_alg+0.2M Cl_analysis/origin_graphs/BeadTracks.png" width="49%">
-</p>
-
-<p align="center">
-  <img src="results/3_alg+0.2M Cl_analysis/drying_map.png" width="800">
-</p>
-
-<p align="center">
-  <img src="results/3_alg+0.2M Cl_analysis/origin_hist_frames/histogram_timelapse.gif" width="500">
-</p>
-
-<h1 align="center">⠂⠄⠄⠂⠁⠁⠂⠄⠄⠂⠁⠁⠂⠄⠄⠂ ⠂⠄⠄⠂☆‧</h1>
-
-<p align="center">
-  <img src="results/comparison_timelapse.gif" width="800">
-</p>
-
-<p align="center">
-  <img src="results/comparison_histogram.gif" width="800">
-</p>
 
 <h1 align="center">⠂⠄⠄⠂⠁⠁⠂⠄⠄⠂⠁⠁⠂⠄⠄⠂ ⠂⠄⠄⠂☆‧</h1>
 
