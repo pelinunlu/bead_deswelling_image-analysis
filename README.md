@@ -58,3 +58,14 @@ A 5 TL coin (28.0 mm) lies beside the dish as the size scale.
 <p align="center">
   <img src="results/comparison_histogram.gif" width="800">
 </p>
+
+<h1 align="center">⠂⠄⠄⠂⠁⠁⠂⠄⠄⠂⠁⠁⠂⠄⠄⠂ ⠂⠄⠄⠂☆‧</h1>
+<h3 align="center">Software and references</h3>
+<p align="center">
+Bead segmentation uses Cellpose-SAM by the MouseLand lab (HHMI Janelia), installed with pip.<br>
+None of its code or model weights are included in this repository.
+</p>
+<p align="center">
+[1] PASTE THE REFERENCE FROM YOUR REPORT HERE.<br>
+Code: <a href="https://github.com/MouseLand/cellpose">github.com/MouseLand/cellpose</a>
+</p>
