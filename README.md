@@ -27,7 +27,7 @@ A 5 TL coin (28.0 mm) lies beside the dish as the size scale.
   <tr><td>Drying</td><td>Room temperature, open bench, until all beads dried (35.7–50.2 h)</td></tr>
   <tr><td>Lighting</td><td>Bench lighting diffused with white paper</td></tr>
   <tr><td>Camera</td><td>Canon EOS Rebel T2i, fixed above the dish</td></tr>
-  <tr><td>Focal length</td><td>55 mm (lens model not recorded)</td></tr>
+  <tr><td>Focal length</td><td>55 mm </td></tr>
   <tr><td>Mode</td><td>Manual exposure, no exposure compensation</td></tr>
   <tr><td>Aperture</td><td>f/7.1 (3_alg+0.2M Cl: f/8)</td></tr>
   <tr><td>Shutter speed</td><td>1.3 s (3_alg+0.2M Cl: 1 s)</td></tr>
