@@ -19,7 +19,6 @@
 Each folder holds the time-lapse of one Petri dish.<br>
 A 5 TL coin (28.0 mm) lies beside the dish as the size scale.
 
-Python scripts were written by assisting Claude Opus 5.5. All analysis choices were done by myself. 
 </p>
 
 <h3 align="center"> ────────「  Set-up and imaging  」──────── </h3>
@@ -72,4 +71,6 @@ Code: <a href="https://github.com/MouseLand/cellpose">github.com/MouseLand/cellp
 <p>
 [2] van der Walt, S., Schönberger, J. L., Nunez-Iglesias, J., Boulogne, F., Warner, J. D., Yager, N., Gouillart, E. &amp; Yu, T. (2014). scikit-image: image processing in Python. <i>PeerJ</i>, 2, e453. <a href="https://doi.org/10.7717/peerj.453">doi:10.7717/peerj.453</a><br>
 Code: <a href="https://github.com/scikit-image/scikit-image">github.com/scikit-image/scikit-image</a>
+
+Python scripts were written by assisting Claude Opus 5.5. All analysis choices were done by myself. 
 </p>
