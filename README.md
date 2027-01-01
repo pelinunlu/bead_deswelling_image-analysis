@@ -62,7 +62,6 @@ A 5 TL coin (28.0 mm) lies beside the dish as the size scale.
   <img src="results/comparison_histogram.gif" width="800">
 </p>
 
-<h1 align="center">⠂⠄⠄⠂⠁⠁⠂⠄⠄⠂⠁⠁⠂⠄⠄⠂ ⠂⠄⠄⠂☆‧</h1>
 
 <h3 align="center"> ────────「 Software and references 」────────</h3>
 <p>
