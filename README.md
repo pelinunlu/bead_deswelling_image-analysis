@@ -25,7 +25,7 @@ A 5 TL coin (28.0 mm) lies beside the dish as the size scale.
 <h3 align="center">Image processing</h3>
 <table align="center">
   <tr><th align="center">Step / setting</th><th align="center">Value</th></tr>
-  <tr><td align="center">Segmentation model</td><td align="center">Cellpose-SAM (cpsam_v2), pre-trained, no retraining</td></tr>
+  <tr><td align="center">Segmentation model</td><td align="center"><a href="https://github.com/MouseLand/cellpose">Cellpose-SAM</a> (cpsam_v2), pre-trained, no retraining [1]</td></tr>
   <tr><td align="center">Hardware</td><td align="center">NVIDIA GeForce RTX 3050, PyTorch with CUDA</td></tr>
   <tr><td align="center">Cellpose input scale</td><td align="center">0.4 of full resolution (beads ≈ 20–60 px)</td></tr>
   <tr><td align="center">Default thresholds</td><td align="center">flow 0.4, cell probability 0.0</td></tr>
