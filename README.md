@@ -1,12 +1,5 @@
 <h1 align="center">bead_deswelling_image-analysis</h1>
 
-
-<p>
-Each folder holds the time-lapse of one Petri dish.<br>
-A 5 TL coin (28.0 mm) lies beside the dish as the size scale.
-</p>
-
-
 <p align="center">
   <img src="results/3_alg+0.2M Cl_analysis/timelapse.gif" width="49%">
   <img src="results/3_alg+0.2M Cl_analysis/origin_graphs/BeadTracks.png" width="49%">
@@ -32,7 +25,12 @@ A 5 TL coin (28.0 mm) lies beside the dish as the size scale.
 
 <h1 align="center">⠂⠄⠄⠂⠁⠁⠂⠄⠄⠂⠁⠁⠂⠄⠄⠂ ⠂⠄⠄⠂☆‧</h1>
 
-<h3 align="center">Sample preparation and imaging</h3>
+<p>
+Each folder holds the time-lapse of one Petri dish.<br>
+A 5 TL coin (28.0 mm) lies beside the dish as the size scale.
+</p>
+
+<h3 align="center">Set-up and imaging </h3>
 <table align="center">
   <tr><th>Step / setting</th><th>Value</th></tr>
   <tr><td>Bead transfer</td><td>Sieved out of the distilled-water bath, drained 1 min, packed in a tight single layer in a Petri dish</td></tr>
