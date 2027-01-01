@@ -20,7 +20,7 @@ Each folder holds the time-lapse of one Petri dish.<br>
 A 5 TL coin (28.0 mm) lies beside the dish as the size scale.
 </p>
 
-<h3 align="center">Set-up and imaging </h3>
+<h3 align="center"> 「  Set-up and imaging  」 </h3>
 <table align="center">
   <tr><th>Step / setting</th><th>Value</th></tr>
   <tr><td>Bead transfer</td><td>Sieved out of the distilled-water bath, drained 1 min, packed in a tight single layer in a Petri dish</td></tr>
@@ -38,7 +38,7 @@ A 5 TL coin (28.0 mm) lies beside the dish as the size scale.
   <tr><td>Interval</td><td>60.4 min (median)</td></tr>
 </table>
 
-<h3 align="center"> 「 ✦ Image processing ✦ 」</h3>
+<h3 align="center"> 「 Image processing 」</h3>
 <table align="center">
   <tr><th>Step / setting</th><th>Value</th></tr>
   <tr><td>Segmentation model</td><td><a href="https://github.com/MouseLand/cellpose">Cellpose-SAM</a> (cpsam_v2), pre-trained, no retraining [1]</td></tr>
@@ -64,7 +64,7 @@ A 5 TL coin (28.0 mm) lies beside the dish as the size scale.
 
 <h1 align="center">⠂⠄⠄⠂⠁⠁⠂⠄⠄⠂⠁⠁⠂⠄⠄⠂ ⠂⠄⠄⠂☆‧</h1>
 
-<h3 align="center">Software and references</h3>
+<h3 align="center"> 「Software and references」</h3>
 <p>
 Bead segmentation uses Cellpose-SAM by the MouseLand lab (HHMI Janelia), installed with pip.
 None of its code or model weights are included in this repository.
