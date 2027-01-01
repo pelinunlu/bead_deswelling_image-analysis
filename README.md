@@ -62,9 +62,7 @@ A 5 TL coin (28.0 mm) lies beside the dish as the size scale.
 
 
 <h3 align="center"> ────────「 Software and references 」────────</h3>
-<p>
-Bead segmentation uses Cellpose-SAM by the MouseLand lab (HHMI Janelia), and size and shape measurement uses scikit-image. Both are installed with pip; none of their code or model weights are included in this repository.
-</p>
+
 <p>
 [1] Pachitariu, M., Rariden, M. &amp; Stringer, C. (2025). Cellpose-SAM: superhuman generalization for cellular segmentation. <i>bioRxiv</i>. <a href="https://doi.org/10.1101/2025.04.28.651001">doi:10.1101/2025.04.28.651001</a><br>
 Code: <a href="https://github.com/MouseLand/cellpose">github.com/MouseLand/cellpose</a>
