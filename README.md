@@ -18,6 +18,8 @@
 <p>
 Each folder holds the time-lapse of one Petri dish.<br>
 A 5 TL coin (28.0 mm) lies beside the dish as the size scale.
+
+Python scripts were written by assisting Claude Opus 5.5. All analysis choices were done by myself. 
 </p>
 
 <h3 align="center"> ────────「  Set-up and imaging  」──────── </h3>
