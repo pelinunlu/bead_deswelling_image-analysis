@@ -66,6 +66,6 @@ Bead segmentation uses Cellpose-SAM by the MouseLand lab (HHMI Janelia), install
 None of its code or model weights are included in this repository.
 </p>
 <p align="center">
-[1] PASTE THE REFERENCE FROM YOUR REPORT HERE.<br>
+[1] Pachitariu, M., Rariden, M. &amp; Stringer, C. (2025). Cellpose-SAM: superhuman generalization for cellular segmentation. <i>bioRxiv</i>. <a href="https://doi.org/10.1101/2025.04.28.651001">doi:10.1101/2025.04.28.651001</a><br>
 Code: <a href="https://github.com/MouseLand/cellpose">github.com/MouseLand/cellpose</a>
 </p>
