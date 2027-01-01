@@ -17,7 +17,7 @@
 
 <p>
 Each folder holds the time-lapse of one Petri dish.<br>
-A 5 TL coin (28.0 mm) lies beside the dish as the size scale.
+A coin lies beside the dish as the size scale.
 
 </p>
 
