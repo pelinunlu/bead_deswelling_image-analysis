@@ -5,9 +5,15 @@ Each folder holds the time-lapse of one Petri dish.<br>
 A 5 TL coin (28.0 mm) lies beside the dish as the size scale.
 </p>
 
-<h3 align="center">Sample preparation and imaging</h3>
 <table align="center">
+<tr>
+<td valign="top">
+
+<h3 align="center">Sample preparation and imaging</h3>
+<table>
   <tr><th>Step / setting</th><th>Value</th></tr>
+  <tr><td>Bead transfer</td><td>Sieved out of the distilled-water bath, drained 1 min, packed in a tight single layer in a Petri dish</td></tr>
+  <tr><td>Drying</td><td>Room temperature, open bench, until all beads dried (35.7–50.2 h)</td></tr>
   <tr><td>Lighting</td><td>Bench lighting diffused with white paper</td></tr>
   <tr><td>Camera</td><td>Canon EOS Rebel T2i, fixed above the dish</td></tr>
   <tr><td>Focal length</td><td>55 mm (lens model not recorded)</td></tr>
@@ -21,8 +27,11 @@ A 5 TL coin (28.0 mm) lies beside the dish as the size scale.
   <tr><td>Interval</td><td>60.4 min (median)</td></tr>
 </table>
 
+</td>
+<td valign="top">
+
 <h3 align="center">Image processing</h3>
-<table align="center">
+<table>
   <tr><th>Step / setting</th><th>Value</th></tr>
   <tr><td>Segmentation model</td><td><a href="https://github.com/MouseLand/cellpose">Cellpose-SAM</a> (cpsam_v2), pre-trained, no retraining [1]</td></tr>
   <tr><td>Hardware</td><td>NVIDIA GeForce RTX 3050, PyTorch with CUDA</td></tr>
@@ -33,6 +42,10 @@ A 5 TL coin (28.0 mm) lies beside the dish as the size scale.
   <tr><td>Length calibration</td><td>Circular Hough transform on the coin</td></tr>
   <tr><td>Size and shape measurement</td><td>scikit-image, on the full-resolution images, converted to mm</td></tr>
   <tr><td>Software</td><td>Python 3.11, scripts in this repository</td></tr>
+</table>
+
+</td>
+</tr>
 </table>
 
 <p align="center">
